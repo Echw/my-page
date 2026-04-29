@@ -1,0 +1,28 @@
+.background {
+  height: 100vh;
+  left: 0px;
+  position: absolute;
+  right: 0px;
+  top: calc(50% - 50vh);
+  z-index: -1;
+
+  &--video {
+    cursor: auto;
+    width: 100%;
+    height: 100%;
+    border-radius: 0px;
+    display: block;
+    object-fit: cover;
+    background-color: rgba(0, 0, 0, 0);
+    object-position: 50% 50%;
+    position: absolute;
+  }
+
+  &--overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-color: #2daeff;
+    mix-blend-mode: multiply;
+  }
+}
